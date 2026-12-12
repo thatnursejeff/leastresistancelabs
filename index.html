@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Least Resistance Labs | Nursing & Health Informatics Consultancy</title>
+  <meta name="description" content="Clinician-led health informatics consultancy and custom software development built from the front lines of public health in Nova Scotia." />
+  
+  <!-- Pico.css: Classless CSS framework for clean typography, spacing, and responsive grids -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
+  
+  <style>
+    /* Custom Clinical & Technical Palette */
+    :root {
+      --pico-primary: #0f766e;
+      --pico-primary-hover: #115e59;
+      --pico-primary-focus: rgba(15, 118, 110, 0.25);
+      --pico-font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+
+    /* Sticky clean top navigation */
+    header.site-header {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 0.75rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand-mark {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #0f172a;
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark span {
+      color: #0f766e;
+    }
+
+    /* Hero Styling */
+    .hero {
+      padding: 4rem 0 3rem 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #0f766e;
+      background: #ccfbf1;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.25rem;
+      color: #0f172a;
+    }
+
+    .hero p.lead {
+      font-size: 1.2rem;
+      color: #334155;
+      max-width: 65ch;
+      margin-bottom: 2rem;
+    }
+
+    /* Section Spacing */
+    section.content-section {
+      padding: 3.5rem 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    section.content-section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-title {
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-subtitle {
+      color: #475569;
+      margin-bottom: 2rem;
+      max-width: 65ch;
+    }
+
+    /* Cards & App Showcases */
+    article.card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 0.65rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      padding: 1.75rem;
+      height: 100%;
+    }
+
+    .status-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 0.35rem;
+      background: #e0f2fe;
+      color: #0369a1;
+      margin-bottom: 0.75rem;
+    }
+
+    /* Screenshot Container & Placeholder */
+    .screenshot-frame {
+      margin-top: 1.25rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background: #f1f5f9;
+    }
+
+    .screenshot-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .screenshot-placeholder {
+      padding: 3rem 1.5rem;
+      text-align: center;
+      color: #64748b;
+      font-size: 0.9rem;
+      border: 2px dashed #cbd5e1;
+      border-radius: 0.5rem;
+      margin-top: 1.25rem;
+      background: #f8fafc;
+    }
+
+    /* About & Contact Highlights */
+    .about-box {
+      background: #ffffff;
+      border-left: 4px solid #0f766e;
+      padding: 2rem;
+      border-radius: 0 0.65rem 0.65rem 0;
+      border-top: 1px solid #e2e8f0;
+      border-right: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    footer {
+      padding: 2rem 0;
+      text-align: center;
+      color: #64748b;
+      font-size: 0.9rem;
+      border-top: 1px solid #e2e8f0;
+      background: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container">
+      <nav>
+        <ul>
+          <li><a href="#" class="brand-mark">Least Resistance <span>Labs</span></a></li>
+        </ul>
+        <ul>
+          <li><a href="#why-informatics">Approach</a></li>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#software">Software</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" role="button" class="outline">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <span class="eyebrow">Nursing &amp; Health Informatics Consultancy</span>
+      <h1>Practical software built from the front lines of public health.</h1>
+      <p class="lead">
+        Least Resistance Labs replaces scattered spreadsheets, convoluted workarounds, and manual bottlenecks with clean, single-interface tools designed around how healthcare teams actually work.
+      </p>
+      <div class="grid" style="max-width: 440px;">
+        <a href="#contact" role="button">Discuss a Project</a>
+        <a href="#software" role="button" class="secondary outline">View Active Software</a>
+      </div>
+    </section>
+
+    <!-- 2. Why Nursing & Health Informatics -->
+    <section id="why-informatics" class="content-section">
+      <h2 class="section-title">Software Should Fit Clinical Reality—Not Fight It</h2>
+      <p class="section-subtitle">
+        When tools are designed far away from the point of care, clinical teams compensate with fragile trackers, duplicate data entry, and makeshift workarounds. Effective health informatics bridges the gap between front-line clinical needs and technical execution.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <h4>Eliminating "Spreadsheet Sprawl"</h4>
+          <p>
+            Consolidating fragmented Excel trackers, disconnected Smartsheet boards, and shared-calendar databases into one reliable, structured interface.
+          </p>
+        </article>
+
+        <article class="card">
+          <h4>Reducing Friction &amp; Error</h4>
+          <p>
+            Replacing multi-step, "too many hands in the pot" processes with streamlined workflows that protect data quality and cut down administrative fatigue.
+          </p>
+        </article>
+
+        <article class="card">
+          <h4>Clinical-to-Technical Translation</h4>
+          <p>
+            Building software grounded in real public health regulations, clinical safety, and privacy requirements—without losing key details between clinicians and IT.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Solutions & Services -->
+    <section id="solutions" class="content-section">
+      <h2 class="section-title">How We Help</h2>
+      <p class="section-subtitle">
+        Targeted software development and informatics consulting for public health programs, clinics, and healthcare partners.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <h4>Custom Clinical &amp; Public Health Apps</h4>
+          <p>
+            Purpose-built web applications and operational utilities tailored to specific clinic bottlenecks—from patient queue management to point-of-care clinical references.
+          </p>
+        </article>
+
+        <article class="card">
+          <h4>Workflow &amp; Data Consolidation</h4>
+          <p>
+            Auditing convoluted, multi-platform tracking processes and unifying scattered data entry into a single, intuitive screen with clear accountability.
+          </p>
+        </article>
+
+        <article class="card">
+          <h4>Informatics Advisory &amp; Prototyping</h4>
+          <p>
+            Translating complex clinical and operational requirements into working prototypes so teams can validate real workflows before committing to heavy vendor overhead.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Featured Software -->
+    <section id="software" class="content-section">
+      <h2 class="section-title">Selected Software</h2>
+      <p class="section-subtitle">
+        Both applications below are currently running in live clinical environments under active supervision. Screenshots are shown; direct application access is restricted to authorized clinical partners.
+      </p>
+
+      <div class="grid">
+        <!-- App 1: EvoQueue -->
+        <article class="card">
+          <span class="status-badge">Live Production • Late-Stage Beta</span>
+          <h3>EvoQueue</h3>
+          <p><strong>Clinic Queue &amp; Operations Management System</strong></p>
+          <p>
+            High-volume health clinics often rely on fragmented communication and manual status tracking to manage patient flow. EvoQueue brings real-time queue visibility, patient flow tracking, and core daily clinic operations into a single unified interface.
+          </p>
+          
+          <!-- HOW TO ADD YOUR SCREENSHOT:
+               1. Save your scrubbed screenshot as "evoqueue-screenshot.png" in the same folder as index.html
+               2. Delete the <div class="screenshot-placeholder"> block below and uncomment the <div class="screenshot-frame"> block -->
+          
+          <div class="screenshot-placeholder">
+            <strong>EvoQueue Screenshot Placeholder</strong><br />
+            Save your screenshot as <code>evoqueue-screenshot.png</code> in your GitHub repo to display it here.
+          </div>
+
+          <!--
+          <div class="screenshot-frame">
+            <img src="evoqueue-screenshot.png" alt="EvoQueue clinic queue management interface" />
+          </div>
+          -->
+        </article>
+
+        <!-- App 2: Vaxxy-Pal -->
+        <article class="card">
+          <span class="status-badge">Live Production • Late-Stage Beta</span>
+          <h3>Vaxxy-Pal</h3>
+          <p><strong>Interactive Publicly Funded Vaccine Repository (Nova Scotia)</strong></p>
+          <p>
+            Front-line immunization providers lose valuable clinical time cross-referencing dense policy documents and static tables. Vaxxy-Pal organizes Nova Scotia's publicly funded vaccines into a fast, searchable interface covering indications, eligibility, dosing schedules, contraindications, and special considerations.
+          </p>
+
+          <!-- HOW TO ADD YOUR SCREENSHOT:
+               1. Save your scrubbed screenshot as "vaxxypal-screenshot.png" in the same folder as index.html
+               2. Delete the <div class="screenshot-placeholder"> block below and uncomment the <div class="screenshot-frame"> block -->
+
+          <div class="screenshot-placeholder">
+            <strong>Vaxxy-Pal Screenshot Placeholder</strong><br />
+            Save your screenshot as <code>vaxxypal-screenshot.png</code> in your GitHub repo to display it here.
+          </div>
+
+          <!--
+          <div class="screenshot-frame">
+            <img src="vaxxypal-screenshot.png" alt="Vaxxy-Pal interactive vaccine schedule and eligibility interface" />
+          </div>
+          -->
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. About Least Resistance Labs -->
+    <section id="about" class="content-section">
+      <h2 class="section-title">About Least Resistance Labs</h2>
+      <div class="about-box">
+        <p>
+          Least Resistance Labs was built on a straightforward observation from the front lines of public health nursing: <strong>clinicians don't resist technology—they resist tools that make their jobs harder.</strong>
+        </p>
+        <p>
+          As a practicing public health nurse and software developer in Nova Scotia, I work inside the exact clinical and administrative workflows that frequently slow healthcare teams down. Rather than accepting convoluted spreadsheets and multi-platform workarounds as "just how things work," I design lightweight, intuitive software where the easiest path is also the most accurate one.
+        </p>
+        <ul>
+          <li><strong>Front-Line Clinical Perspective:</strong> Grounded in daily public health nursing, immunization delivery, clinic flow, and population health operations.</li>
+          <li><strong>End-to-End Execution:</strong> Hands-on experience scoping, building, and supervising custom applications in live clinical settings.</li>
+          <li><strong>Scalable Collaboration:</strong> Working directly with clinical and operational leads, and collaborating with trusted technical and clinical specialists whenever projects scale.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section id="contact" class="content-section">
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="section-subtitle">
+        Dealing with a fragmented tracking process, a spreadsheet nightmare, or an idea for a clinical tool? Reach out directly to start a conversation.
+      </p>
+
+      <article class="card" style="max-width: 600px;">
+        <p style="margin-bottom: 0.75rem;">
+          <strong>Email:</strong> <a href="mailto:thatnursejeff@gmail.com">thatnursejeff@gmail.com</a>
+        </p>
+        <p style="margin-bottom: 0.75rem;">
+          <strong>Phone / Text:</strong> <a href="tel:+19024037216">902-403-7216</a>
+        </p>
+        <p style="margin-bottom: 0;">
+          <strong>Location:</strong> Nova Scotia, Canada
+        </p>
+      </article>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; <span id="year"></span> Least Resistance Labs • Nursing &amp; Health Informatics Consultancy
+    </div>
+  </footer>
+
+  <script>
+    // Automatically keeps the copyright year current
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
