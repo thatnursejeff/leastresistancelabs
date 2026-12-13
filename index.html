@@ -33,16 +33,23 @@
       z-index: 100;
     }
 
-    .brand-mark {
-      font-weight: 700;
-      font-size: 1.1rem;
-      color: #0f172a;
+        .brand-mark {
+      display: inline-flex;
+      align-items: center;
       text-decoration: none;
-      letter-spacing: -0.02em;
     }
 
-    .brand-mark span {
-      color: #0f766e;
+    .brand-mark img {
+      height: 44px; /* Adjust between 38px and 52px to taste */
+      width: auto;
+      display: block;
+    }
+
+    /* Slightly taller allowance on mobile for the stacked logo so text stays readable */
+    @media (max-width: 767px) {
+      .brand-mark img {
+        height: 52px;
+      }
     }
 
     /* Hero Styling */
@@ -175,7 +182,16 @@
     <div class="container">
       <nav>
         <ul>
-          <li><a href="#" class="brand-mark">Least Resistance <span>Labs</span></a></li>
+          <li>
+            <a href="#" class="brand-mark" aria-label="Least Resistance Labs Home">
+              <picture>
+                <!-- Desktop & Tablet (768px and wider): Loads horizontal logo -->
+                <source media="(min-width: 768px)" srcset="lrl_desktop.png" />
+                <!-- Mobile (under 768px): Loads stacked logo -->
+                <img src="lrl_mobile.png" alt="Least Resistance Labs" />
+              </picture>
+            </a>
+          </li>
         </ul>
         <ul>
           <li><a href="#why-informatics">Approach</a></li>
