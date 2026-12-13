@@ -27,28 +27,77 @@
     header.site-header {
       background: #ffffff;
       border-bottom: 1px solid #e2e8f0;
-      padding: 0.75rem 0;
+      padding: 0.65rem 0;
       position: sticky;
       top: 0;
       z-index: 100;
     }
 
-        .brand-mark {
+    header.site-header nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    /* Prevent Pico.css from shrinking the logo container to 0px */
+    header.site-header nav ul:first-child {
+      flex-shrink: 0;
+      margin: 0;
+      padding: 0;
+    }
+
+    header.site-header nav ul:first-child li {
+      padding: 0;
+    }
+
+    .brand-mark {
       display: inline-flex;
       align-items: center;
       text-decoration: none;
+      padding: 0 !important;
+      margin: 0 !important;
     }
 
+    .brand-mark picture {
+      display: block;
+      line-height: 0;
+    }
+
+    /* Desktop horizontal logo sizing */
     .brand-mark img {
-      height: 44px; /* Adjust between 38px and 52px to taste */
+      height: 54px;
       width: auto;
+      max-width: none !important;
       display: block;
     }
 
-    /* Slightly taller allowance on mobile for the stacked logo so text stays readable */
+    /* Mobile layout: center stacked logo above compact nav links */
     @media (max-width: 767px) {
+      header.site-header nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.35rem;
+      }
+
       .brand-mark img {
-        height: 52px;
+        height: 64px;
+        width: auto;
+      }
+
+      header.site-header nav ul:last-child {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.25rem 0.75rem;
+        margin: 0;
+        padding: 0;
+      }
+
+      header.site-header nav ul:last-child li {
+        padding: 0.2rem 0.35rem;
+        font-size: 0.9rem;
       }
     }
 
@@ -211,7 +260,7 @@
       <span class="eyebrow">Nursing &amp; Health Informatics Consultancy</span>
       <h1>Practical software built from the front lines of healthcare.</h1>
       <p class="lead">
-        Least Resistance Labs offers practical solutions to replace scattered spreadsheets, fragmentrd workarounds, sub-optimal data management, and manual bottlenecks with clean, single-interface tools designed around how healthcare teams actually work.
+        Least Resistance Labs offers practical solutions to replace scattered spreadsheets, fragmented workarounds, sub-optimal data management, and manual bottlenecks with clean, single-interface tools designed around how healthcare teams actually work.
       </p>
       <div class="grid" style="max-width: 440px;">
         <a href="#contact" role="button">Discuss a Project</a>
@@ -259,7 +308,7 @@
 
       <div class="grid">
         <article class="card">
-          <h4>Custom Clinical & Back-End Apps</h4>
+          <h4>Custom Clinical &amp; Back-End Apps</h4>
           <p>
             Purpose-built web applications and operational utilities tailored to specific clinic bottlenecks—from patient queue management to point-of-care clinical references.
           </p>
@@ -298,7 +347,6 @@
             High-volume health clinics often rely on fragmented communication and manual status tracking to manage patient flow. EvoQueue brings real-time queue visibility, patient flow tracking, and core daily clinic operations into a single unified interface.
           </p>
           
-          
           <div class="screenshot-frame">
             <img src="evoqueue-screenshot.png" alt="EvoQueue clinic queue management interface" />
           </div>
@@ -313,11 +361,9 @@
             Front-line immunization providers lose valuable clinical time cross-referencing dense policy documents and static tables. Vaxxy-Pal organizes Nova Scotia's publicly funded vaccines into a fast, searchable interface covering indications, eligibility, dosing schedules, contraindications, and special considerations.
           </p>
 
-          
           <div class="screenshot-frame">
             <img src="vaxxypal-screenshot.png" alt="Vaxxy-Pal interactive vaccine schedule and eligibility interface" />
           </div>
-      
         </article>
       </div>
     </section>
