@@ -135,6 +135,23 @@
       margin-bottom: 2rem;
     }
 
+        .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .hero-actions a[role="button"] {
+      white-space: nowrap;
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 576px) {
+      .hero-actions a[role="button"] {
+        width: 100%;
+      }
+    }
+
     /* Section Spacing */
     section.content-section {
       padding: 3.5rem 0;
@@ -262,7 +279,7 @@
       <p class="lead">
         Least Resistance Labs offers practical solutions to replace scattered spreadsheets, fragmented workarounds, sub-optimal data management, and manual bottlenecks with clean, single-interface tools designed around how healthcare teams actually work.
       </p>
-      <div class="grid" style="max-width: 440px;">
+            <div class="hero-actions">
         <a href="#contact" role="button">Discuss a Project</a>
         <a href="#software" role="button" class="secondary outline">View Current Software</a>
       </div>
